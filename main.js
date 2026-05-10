@@ -25,7 +25,7 @@ const innerEdges = new THREE.EdgesGeometry(innerGeometry);
 const innerEdgeMaterial = new THREE.LineBasicMaterial({ color: 0x00ff00 });
 const innerEdgeLines = new THREE.LineSegments(innerEdges, innerEdgeMaterial);
 
-const sphereGeometry = new THREE.SphereGeometry(0.3, 6, 6);
+const sphereGeometry = new THREE.SphereGeometry(0.3, 8, 8);
 const sphereMaterial = new THREE.MeshBasicMaterial({
   color: 0x00cf00,
   wireframe: true,
