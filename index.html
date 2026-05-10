@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Obracający się sześcian - Three.js</title>
+        <!-- 1. Dołączamy bibliotekę Three.js z CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+        <style>
+            /* 2. Ustawiamy styl dla kontenera z kanwą (opcjonalnie) */
+            body {
+                margin: 0;
+                overflow: hidden;
+            }
+            canvas {
+                display: block;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- 3. Tworzymy kontener dla sceny Three.js -->
+        <script src="main.js"></script>
+        <!--<script>
+            const scene = new THREE.Scene();
+
+            // 5. Tworzymy kamerę perspektywiczną:
+            //    - 75° kąt widzenia (FOV)
+            //    - szerokość/ wysokość okna przeglądarki
+            //    - 0.1 i 1000 to bliskie i dalekie płaszczyzny przycięcia (clipping planes)
+            const camera = new THREE.PerspectiveCamera(
+                75,
+                window.innerWidth / window.innerHeight,
+                0.1,
+                1000,
+            );
+
+            // 6. Ustawiamy pozycję kamery (x, y, z)
+            camera.position.z = 5;
+
+            // 7. Tworzymy renderer (odpowiada za wyświetlanie sceny w kanwie)
+            const renderer = new THREE.WebGLRenderer();
+
+            // 8. Ustawiamy rozmiar renderera na rozmiar okna przeglądarki
+            renderer.setSize(window.innerWidth, window.innerHeight);
+
+            // 9. Dodajemy kanwę renderera do dokumentu HTML
+            document.body.appendChild(renderer.domElement);
+
+            // --- KROK 2: Tworzenie sześcianu ---
+            // 10. Tworzymy geometrię sześcianu (1x1x1)
+            const geometry = new THREE.BoxGeometry(1, 1, 1);
+
+            // 11. Tworzymy materiał (kolor niebieski)
+            const material = new THREE.MeshBasicMaterial({ color: 0x00ff00 });
+
+            // 12. Tworzymy siatkę (mesh) z geometrii i materiału
+            const cube = new THREE.Mesh(geometry, material);
+
+            // 13. Dodajemy sześcian do sceny
+            scene.add(cube);
+
+            // --- KROK 3: Animacja (obracanie sześcianem) ---
+            // 14. Definiujemy funkcję animacji
+            function animate() {
+                // 15. Żądamy kolejnej klatki animacji (pętla animacji)
+                requestAnimationFrame(animate);
+
+                // 16. Obracamy sześcian o 0.01 radiana wokół osi X i Y
+                cube.rotation.x += 0.01;
+                cube.rotation.y += 0.01;
+
+                // 17. Renderujemy scenę z punktu widzenia kamery
+                renderer.render(scene, camera);
+            }
+
+            // 18. Wywołujemy funkcję animacji, aby ją uruchomić
+            animate();
+
+            // --- KROK 4: Obsługa zmiany rozmiaru okna (opcjonalnie) ---
+            // 19. Dodajemy nasłuchiwacz zdarzenia zmiany rozmiaru okna
+            window.addEventListener("resize", () => {
+                // 20. Aktualizujemy proporcje kamery
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+
+                // 21. Aktualizujemy rozmiar renderera
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+        </script>-->
+    </body>
+</html>
